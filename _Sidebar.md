@@ -1,0 +1,5 @@
+- [Home](https://github.com/DragonPoika/Shadowforms/wiki)
+- [Shadowforms](https://github.com/DragonPoika/Shadowforms/wiki/Shadowforms)
+- [Items](https://github.com/DragonPoika/Shadowforms/wiki/Items)
+- [Blocks](https://github.com/DragonPoika/Shadowforms/wiki/Blocks)
+- [Structures](https://github.com/DragonPoika/Shadowforms/wiki/Structures)
