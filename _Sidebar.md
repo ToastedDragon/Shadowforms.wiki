@@ -3,3 +3,4 @@
 - [Items](https://github.com/DragonPoika/Shadowforms/wiki/Items)
 - [Blocks](https://github.com/DragonPoika/Shadowforms/wiki/Blocks)
 - [Structures](https://github.com/DragonPoika/Shadowforms/wiki/Structures)
+- [Ancient Enchants](https://github.com/DragonPoika/Shadowforms/wiki/Ancient-Enchants)
