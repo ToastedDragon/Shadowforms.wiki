@@ -1,5 +1,6 @@
 The Mechanical Altar is a new block that can be used to damage nearby mobs every second.<br>
-It requires the [Blackened Heart](https://github.com/DragonPoika/Shadowforms/wiki/Blackened-Heart) to be used. It also needs to be powered with redstone. It has a light level of 15 when lit.
+It requires the [Blackened Heart](https://github.com/DragonPoika/Shadowforms/wiki/Blackened-Heart) to be used. It also needs to be powered with redstone. It has a light level of 15 when lit.<br>
+<img align="right" width="100" src="https://github.com/DragonPoika/Shadowforms/assets/79696015/08a65b0f-fcbc-4e4e-9ed5-ebf7e6b75c7c">
 
 <img width="800" alt="A picture of a Mechanical Altar and one that has a Blackened Heart and is powered." src="https://github.com/DragonPoika/Shadowforms/assets/79696015/2ae36f7d-b9d2-42f1-8963-bd917f0cd991">
 
